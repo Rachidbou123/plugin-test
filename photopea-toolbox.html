@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Photopea Toolbox</title>
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#222;
+    color:white;
+    padding:15px;
+}
+button{
+    width:100%;
+    padding:10px;
+    margin:6px 0;
+    font-size:16px;
+}
+</style>
+</head>
+<body>
+
+<h2>Photopea Toolbox</h2>
+
+<button onclick="app.echoToOE('app.activeDocument.rotateCW()')">
+Rotate Right
+</button>
+
+<button onclick="app.echoToOE('app.activeDocument.rotateCCW()')">
+Rotate Left
+</button>
+
+<button onclick="app.echoToOE('app.activeDocument.flatten()')">
+Flatten Image
+</button>
+
+<script>
+var app = parent;
+</script>
+
+</body>
+</html>
